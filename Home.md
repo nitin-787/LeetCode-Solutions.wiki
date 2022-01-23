@@ -4,4 +4,4 @@ Welcome to the LeetCode-Solutions wiki!
 
 **Day 2: Ques no. 1672 LeetCode** - [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/)
 
-**Day 3: Ques no. 1295 LeetCode** - _[Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/)___
+**Day 3: Ques no. 1295 LeetCode** - _[Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/)
