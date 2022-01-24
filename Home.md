@@ -5,3 +5,5 @@ Welcome to the LeetCode-Solutions wiki!
 **Day 2: Ques no. 1672 LeetCode** - [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/)
 
 **Day 3: Ques no. 1295 LeetCode** - _[Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/)
+
+**Day 4: GeeksForGeeks** - [Find position of an element in a sorted array of infinite numbers](https://www.geeksforgeeks.org/find-position-element-sorted-array-infinite-numbers/)
