@@ -7,3 +7,5 @@ Welcome to the LeetCode-Solutions wiki!
 **Day 3: Ques no. 1295 LeetCode** - [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/)
 
 **Day 4: GeeksForGeeks** - [Find position of an element in a sorted array of infinite numbers](https://www.geeksforgeeks.org/find-position-element-sorted-array-infinite-numbers/)
+
+**Day 5: Ques no. 34 Leetcode** - [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/)
