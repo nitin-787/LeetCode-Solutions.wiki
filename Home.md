@@ -16,4 +16,4 @@ Days Skip - will be updated here...
 
 **Day 6 : Ques no. 852 LeetCode** - [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/)
 
-**Day 7 : Ques no. 33 LeetCode** - 
+**Day 7 : Ques no. 33 LeetCode** - [Find Peak Element](https://leetcode.com/problems/find-peak-element/)
