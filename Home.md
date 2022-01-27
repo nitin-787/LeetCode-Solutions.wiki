@@ -1,8 +1,5 @@
-Welcome to the LeetCode-Solutions wiki! Start date - 21/01/2222 let's see till how far I go..
+# Welcome to the LeetCode-Solutions wiki! Start date - 21/01/2222 let's see till how far I go..
 
-Repo Achivements - 1 week completed 20 jan 22 to 27 jan 22
-
-Days Skip - will be updated here...
 
 **Day 1: Ques no. 744 LeetCode** - [Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target/)
 
