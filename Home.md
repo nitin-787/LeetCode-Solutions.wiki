@@ -1,4 +1,8 @@
-Welcome to the LeetCode-Solutions wiki!
+Welcome to the LeetCode-Solutions wiki! Start date - 21/01/2222 let's see till how far I go..
+
+Repo Achivements - 1 week completed 20 jan 22 to 27 jan 22
+
+Days Skip - will be updated here...
 
 **Day 1: Ques no. 744 LeetCode** - [Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target/)
 
@@ -10,4 +14,6 @@ Welcome to the LeetCode-Solutions wiki!
 
 **Day 5: Ques no. 34 Leetcode** - [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/)
 
-**Day 6 : Ques no 852 LeetCode** - [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/)
+**Day 6 : Ques no. 852 LeetCode** - [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/)
+
+**Day 7 : Ques no. 33 LeetCode** - 
