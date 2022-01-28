@@ -1,4 +1,4 @@
-# Welcome to the LeetCode-Solutions wiki! Start date - 21/01/2222 let's see till how far I go..
+# Welcome to the LeetCode-Solutions wiki! Start date - 21/01/2222 let's see how far I go...
 
 
 **Day 1: Ques no. 744 LeetCode** - [Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target/)
@@ -14,3 +14,5 @@
 **Day 6 : Ques no. 852 LeetCode** - [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/)
 
 **Day 7 : Ques no. 33 LeetCode** - [Find Peak Element](https://leetcode.com/problems/find-peak-element/)
+
+**Day 8 : Ques no. 162 LeetCode** - [Find Peak Element](https://leetcode.com/problems/find-peak-element/)
