@@ -18,3 +18,5 @@
 **Day 8 : Ques no. 162 LeetCode** - [Find Peak Element](https://leetcode.com/problems/find-peak-element/)
 
 **Day 9 : GeeksForGeeks** - [Find the Rotation Count in Rotated Sorted array](https://www.geeksforgeeks.org/find-rotation-count-rotated-sorted-array/)
+
+**Day 10: Ques no. 704 LeetCode** - [Simple Binary Search](https://leetcode.com/problems/binary-search/)
