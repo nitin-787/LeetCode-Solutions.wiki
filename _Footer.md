@@ -1,3 +1,1 @@
-## Repo Achivements - 1 week completed 20 Jan 22 to 27 Jan 22
-
-## Days Skip - will be updated here...
+## Repo Achievements - 1 week completed 20 Jan 22 to 27 Jan 22
