@@ -20,3 +20,7 @@
 **Day 9 : GeeksForGeeks** - [Find the Rotation Count in Rotated Sorted array](https://www.geeksforgeeks.org/find-rotation-count-rotated-sorted-array/)
 
 **Day 10: Ques no. 704 LeetCode** - [Simple Binary Search](https://leetcode.com/problems/binary-search/)
+
+**Day 11: Skipped**
+
+**Day 12: Ques no. 74 LeetCode** - [Sort Colors Aka bubble sort](https://leetcode.com/problems/sort-colors/)
