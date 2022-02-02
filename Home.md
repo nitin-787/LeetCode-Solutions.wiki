@@ -12,13 +12,13 @@
 
 **Day 5: Ques no. 34 Leetcode** - [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/)
 
-**Day 6 : Ques no. 852 LeetCode** - [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/)
+**Day 6: Ques no. 852 LeetCode** - [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array/)
 
-**Day 7 : Ques no. 33 LeetCode** - [Find Peak Element](https://leetcode.com/problems/find-peak-element/)
+**Day 7: Ques no. 33 LeetCode** - [Find Peak Element](https://leetcode.com/problems/find-peak-element/)
 
-**Day 8 : Ques no. 162 LeetCode** - [Find Peak Element](https://leetcode.com/problems/find-peak-element/)
+**Day 8: Ques no. 162 LeetCode** - [Find Peak Element](https://leetcode.com/problems/find-peak-element/)
 
-**Day 9 : GeeksForGeeks** - [Find the Rotation Count in Rotated Sorted array](https://www.geeksforgeeks.org/find-rotation-count-rotated-sorted-array/)
+**Day 9: GeeksForGeeks** - [Find the Rotation Count in Rotated Sorted array](https://www.geeksforgeeks.org/find-rotation-count-rotated-sorted-array/)
 
 **Day 10: Ques no. 704 LeetCode** - [Simple Binary Search](https://leetcode.com/problems/binary-search/)
 
