@@ -1,4 +1,5 @@
 # Welcome to the LeetCode-Solutions wiki! Start date - 21/01/2222 let's see how far I go...
+### Ans solutions are on my repo - [LeetCode Solutions](https://github.com/nitin-787/LeetCode-Solutions)
 
 
 **Day 1: Ques no. 744 LeetCode** - [Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target/)
